@@ -461,7 +461,11 @@ em, figcaption {
 <li><a href="#important-terminology">Important Terminology</a>
 <ul>
 <li><a href="#dungeon-level">Dungeon Level</a></li>
-<li><a href="#monster-level">Monster Level</a></li>
+<li><a href="#monster-level">Monster Level</a>
+<ul>
+<li><a href="#monster-saves">Monster Saves</a></li>
+</ul>
+</li>
 <li><a href="#character-level">Character Level</a></li>
 <li><a href="#party-size">Party Size</a></li>
 </ul>
@@ -470,6 +474,7 @@ em, figcaption {
 <ul>
 <li><a href="#enemy-reactions">Enemy Reactions</a></li>
 <li><a href="#combat-order">Combat Order</a></li>
+<li><a href="#monster-control">Monster Control</a></li>
 <li><a href="#melee-weapons">Melee Weapons</a></li>
 <li><a href="#ranged-weapons">Ranged Weapons</a></li>
 <li><a href="#empty-handed-fighting">Empty Handed Fighting</a></li>
@@ -548,6 +553,12 @@ em, figcaption {
 <li>Ranged Weapons take up 1 inventory slot.</li>
 </ul>
 </li>
+<li><strong>Throwing Daggers</strong>: Lightweight daggers that can be used by single handed weapon wielders without the need of changing equipment. They inflict <em>(character_level-1)d6/2+(character_level)</em> damage.
+<ul>
+<li>Can't equip a two handed weapon and use throwing daggers at the same time; however, you can use them while wielding a single handed weapon and shield or torch.</li>
+<li>You can store 5 daggers per slot.</li>
+</ul>
+</li>
 <li><strong>Arrows</strong>: Ammunition for your ranged weapon the cost per unit is 2g
 <ul>
 <li>You can store 10 arrows per slot.</li>
@@ -563,7 +574,7 @@ em, figcaption {
 <li><strong>Torches</strong>: They are used to see at a distance (30 ft radius), though monsters can see you as well. Torches are sold in sets of 3 and cost 5g
 <ul>
 <li>One character in your party must carry a torch instead of a shield or two handed weapon.</li>
-<li>You can store 5 torches per slot.</li>
+<li>Each torch takes up one inventory slot.</li>
 </ul>
 </li>
 <li><strong>Brigandine</strong>: Light padded armor with minor steel plate reinforcements. It allows for ease of movement providing light protection. It offers +1 AC, and costs 50g
@@ -629,7 +640,12 @@ em, figcaption {
 <li>Sedative Gas Potions are volatile, you can only store 5 per slot.</li>
 </ul>
 </li>
-<li><strong>Bandages</strong>: A large pad of absorvent cloth, attached to the middle of a strip of thin fabric dowsed in anesthetic and antiseptic oils. Each set of bandages costs 3g.
+<li><strong>Smoke Bomb</strong>: Used to bring confusion to the battle ground all players and enemies that are not immune have <em>-1</em> subtracted from every attack die, making critical attacks extremely unlikely for 1 round. This may not sound like much, but they tend to sell quite well, perhaps there are other uses for them?
+<ul>
+<li>They're volatile so you can only store 5 per slot.</li>
+</ul>
+</li>
+<li><strong>Bandages</strong>: A large pad of absorbent cloth, attached to the middle of a strip of thin fabric dowsed in anesthetic and antiseptic oils. Each set of bandages costs 3g.
 <ul>
 <li>Recover 2 HP (healers recover more), can help with slight injuries.</li>
 <li>Bandages can be used to stop bleeding.</li>
@@ -666,6 +682,9 @@ em, figcaption {
 <p>Level you're currently at in a dungeon (starts at 0), found in calculations as: <strong>dungeon_level</strong>. Again if you're not in a dungeon, then your quest itself determines what this value is.</p>
 <h3 id="monster-level">Monster Level</h3>
 <p>In <strong>The Hunt For The Treasure Of Aural Hall</strong> the level of a monster is always the same as the <strong>dungeon_level</strong>. Monsters have generally <em>(dungeon_level)d6</em> HP as well as damage.</p>
+<h4 id="monster-saves">Monster Saves</h4>
+<p>Monsters also roll a <em>d6</em> for saves. However, monsters have a single save value for all saves and this value depends on the <em>dungeon_level</em> and the <em>character_level</em> of the player its facing. For a monster to successfully save, they must roll greater than: <em>(3+dungeon_level-character_level)</em></p>
+<p>Some monsters are particularly resilient and have boons to their save roll. Conversely there are ways in which party members can decrease the value of their roll.</p>
 <h3 id="character-level">Character Level</h3>
 <p>Level your playable character currently has (starts at <em>1</em>), found in calculations as: <strong>character_level</strong></p>
 <h3 id="party-size">Party Size</h3>
@@ -680,7 +699,7 @@ em, figcaption {
 <p>After that, it's time to begin combat. It's always a wise strategy to carry melee and ranged weapons as well, the best weapon type is having both!!!</p>
 <p>Be mindful of aiming. Some attacks can produce devastating damage, these are known as <a href="#critical-attack">critical attacks</a>, most do normal damage, and some of them are simply <a href="#attack-accuracy">ineffective and miss the target</a>.</p>
 <p>With that out of the way, the next sections will get into detail on the particulars of aiming, tactics, etc.</p>
-<h2 id="enemy-reactions">Enemy Reactions</h2>
+<h3 id="enemy-reactions">Enemy Reactions</h3>
 <p>Monsters  may react in a non-hostile manner (or not); some monsters will only react if there's a Brownie in the party. Throwing a reaction die provides 3 outcomes:</p>
 <table>
 <thead>
@@ -709,8 +728,7 @@ em, figcaption {
 </tbody>
 </table>
 <h3 id="combat-order">Combat Order</h3>
-<p>While nothing would be best than the heroic <strong>DepthRangers</strong> to always strike first, that is not always possible. Especially after lowering the guard during a negocioation. In any case combat order can be determined by doing the following:</p>
-<p>To determine combat order, you must roll a d6:</p>
+<p>While nothing would be best than the heroic <strong>DepthRangers</strong> to always strike first, that is not always possible. Especially after lowering the guard during a negotiation. In any case combat order can be determined by rolling a d6 then looking up the table below:</p>
 <h4 id="combat-order-table">Combat Order Table</h4>
 <table>
 <thead>
@@ -741,11 +759,50 @@ em, figcaption {
 <li><em>Players Strike First</em>: The character who entered the room strikes first. Then attack follows play order. Once all characters have attacked, monsters strike the first character who attacked then the other characters.</li>
 <li><em>Monsters Strike First</em>: Monsters will strike the first character who entered the room first, and then continue following order of play.</li>
 </ul>
+<h3 id="monster-control">Monster Control</h3>
+<p>This section answers a few simple questions:</p>
+<ol>
+<li>Who controls the monsters?</li>
+<li>When do they get their turn?</li>
+<li>Whom do they attack?</li>
+</ol>
+<p>Monster turns are interleaved with character turns, spreading more or less evenly as detailed below:</p>
+<ul>
+<li>First, the Total Monster count is calculated.</li>
+<li>Then monster distribution depends on monster count:
+<ul>
+<li>if the monster count is equal to or greater than the <em>party_size</em>: each character will be assigned one monster following play order until all monsters have been assigned. Once players know which monsters attack which players,it's time for combat to begin:
+<ul>
+<li>Each turn a player performs a combat maneuver with a character and the monsters assigned to it.</li>
+<li>If the players strike first, then the characters perform their combat maneuvers, followed by the monsters.</li>
+<li>If the monsters strike first, the order is flipped (monsters first then characters).</li>
+<li>Play continues until all characters have participated, then the cycle repeats until the battle is over.</li>
+<li>Should one character fall, surviving monsters originally assigned to that character will remain in battle focusing on the next turn's character.</li>
+</ul>
+</li>
+<li>If there's only one monster, monster assignment depends on whether the players or monster go first:
+<ul>
+<li>If the monster goes first, the first player will roll for the monster before controlling its character and then roll its character. Other characters simply perform their maneuvers.</li>
+<li>If the players go first, the last player will roll for its characters first then the monster closes the turn cycle.</li>
+<li>Single monsters attack part members randomly (you can choose to use a die to select its target).</li>
+</ul>
+</li>
+<li>If there's two or some other quantity of monsters that is less than the party size, distribute them as usual but their attacks should be random.</li>
+</ul>
+</li>
+<li>Boss Monsters are a special case, since a Boss usually strikes each turn. In which case they get one turn per character.</li>
+<li>You may choose to make all monster attack random or provide them with a bit more sentience.</li>
+<li>You may even choose to delegate all monsters and events to a dedicated player, in which case that player is your Game Master.</li>
+<li>An alternative to random attacks is attacking opposite to turn order.</li>
+</ul>
+<p>When playing solo or with less players than party members, the players will be taking control of more characters following the guidelines described above. Solo play involves taking over every character (and monster). Two players, implies all characters are divided equally between the two, and so on.</p>
+<p>Consider this the baseline, but there may be Monsters with other behaviors (it's always a good policy to read the monster description with care), or events that alter these dynamics. The underground is full of surprises.</p>
+<p>Once combat is over, exploration resumes with the next player's turn.</p>
 <h3 id="melee-weapons">Melee Weapons</h3>
 <p>Single and Two-Handed weapons are used by front line combatants. They have the advantage of not requiring munitions, plus certain classes have boons specifically for this type of combat.</p>
 <h3 id="ranged-weapons">Ranged Weapons</h3>
 <p>A ranged weapon generates the same level of damage as a melee weapon. Since using a ranged weapon allows the user to attack at a distance, that user is granted +<em>(character_level)</em> AC. When a player is using a ranged weapon, they use both hands so technically ranged weapons are a special class of two handed weapon though they only take up one slot when stored. Meaning a character wielding a ranged weapon can't hold a torch.</p>
-<p>Unfortunately, each use consumes an arrow and you can only have 10 arrows per slot (unless you find a quiver). In addition, you may need a backup melee weapon to switch to if you run out of ammonition. Also, in order to use your ranged weapon you need to equip the ranged weapon ahead of time. Changing weapons mid battle requires spending a turn performing this task.</p>
+<p>Unfortunately, each use consumes an arrow and you can only have 10 arrows per slot (unless you find a quiver). In addition, you may need a backup melee weapon to switch to if you run out of ammunition. Also, in order to use your ranged weapon you need to equip the ranged weapon ahead of time. Changing weapons mid battle requires spending a turn performing this task.</p>
 <p>Finally, you can't use ranged weapons to detain someone who's trying to escape (you use your hands or the flat of the blade).</p>
 <h3 id="empty-handed-fighting">Empty Handed Fighting</h3>
 <p>When a character lacks a weapon, they have single handed weapon accuracy and inflict <em>character_level</em> damage. Meaning that an unarmed party member will throw dice to determine if their attack lands but produce minimal constant damage. Armored enemies will suffer minimal damage from unarmed strikes, if any. So don't enter the dungeon unarmed.</p>
@@ -874,11 +931,11 @@ em, figcaption {
 <p>Normal attacks are attacks that are not devastating <em>Critical Attacks</em>, but also did not miss (see <em>Attack Accuracy</em> above). On a normal attack simply tally the damage dice and add any bonuses (or minuses) to the total damage output then subtract enemy armor if any.</p>
 <h3 id="retreating-from-an-encounter">Retreating From An Encounter</h3>
 <p>What are you a humanoid or a rat person? No retreating, you succeed or die trying!</p>
-<p><em>We actively discourage retreat</em>, however if you wish to include this, then all characters in the party must roll a successful dex save to run away. Upon failure, you spend a turn inactive - in the process of escape you lose tactical advantage while the enemy attacks freely for that round.</p>
+<p><em>We actively discourage retreat</em>, however if you wish to include this, then all characters in the party must roll a successful <em>dex_save</em> to run away. Upon failure, you spend a turn inactive - in the process of escape you lose tactical advantage while the enemy attacks freely for that round.</p>
 <h2 id="hazard-dice-and-non-combat-events">Hazard Dice And Non Combat Events</h2>
 <p>Hazard dice depict the dangerous nature of your profession, thrown after 4 non combat events.</p>
 <h3 id="non-combat-event">Non Combat Event</h3>
-<p>Non Combat Events represent a sizeable lapse of time spent out combat during your adventures. Non Combat events are:</p>
+<p>Non Combat Events represent a sizable lapse of time spent out combat during your adventures. Non Combat events are:</p>
 <ul>
 <li>Revisiting a location</li>
 <li>Searching</li>
@@ -899,7 +956,7 @@ em, figcaption {
 </ul>
 </li>
 </ul>
-<p>In other words, <em>all characters must have planned ahead to be mostly self-sufficient</em>. These transactions are there to provide support but not to compesate for lack of planning.</p>
+<p>In other words, <em>all characters must have planned ahead to be mostly self-sufficient</em>. These transactions are there to provide support but not to compensate for lack of planning.</p>
 <p>Out of combat transactions do not count as non-combat events. Instead they represent activities the party can do without interrupting their travels.</p>
 <h2 id="searching">Searching</h2>
 <p><em>Searching:</em> Players can search for hidden mysteries such as secret doors by rolling a d6 that must be greater than:</p>
@@ -933,7 +990,7 @@ em, figcaption {
 <p><strong>poisoned_level</strong>: When you're poisoned, note the <em>dungeon_level</em> you're currently at when the creature poisoned you. This will be your: &quot;<em>poisoned_level</em>&quot;.</p>
 <p>If your character is poisoned for a second time, it keeps the largest <em>poisoned_level</em> value.</p>
 <p>As an example, if you were poisoned at <em>dungeon_level</em> then poisoned again by a <em>dungeon_level</em> 3 creature, your <em>poisoned_level</em> will be 3; if you're poisoned by a <em>dungeon_level</em> 3 then again at <em>dungeon_level</em> 1, your <em>poisoned_level</em> will also be 3 (you are afflicted by the most potent poison).</p>
-<p>To remove the poison, you can use an antidote, or have your healer purify your wound. If you use an antidote, you must roll vs your <em>poisoned_level</em> to make sure that the antidote is effective. Note that Healer characters have bonuses that make it easier to cure poisons.</p>
+<p>To remove the poison, you can use an antidote, or have your healer purify your wound. If you use an antidote, you must roll vs your <em>poisoned_level</em> to make sure that the antidote is effective. Note that Healer and Ranger characters have bonuses that make it easier to cure poisons.</p>
 <h3 id="sprained">Sprained</h3>
 <p>A character with a minor injury will slow down the party, the party will expend 2 non combat events each time you travel to a visited location.</p>
 <p>Thankfully, this injury is not serious: You can either...</p>
@@ -957,7 +1014,7 @@ em, figcaption {
 <p>Each character consumes a ration, but it doesn't matter who's carrying the rations. Just keep in mind that when you have a brownie in your party sharing a meal may help you make friends out of the less aggressive monsters.</p>
 <p>Therefore, as far as normal HP and status recovery is concerned, it's primarily your healer's job and resting is a luxury that's welcome but can't be taken for granted.</p>
 <h2 id="illumination">Illumination</h2>
-<p>Dwarfs don't need a source of light, however Brownies, Elves and Humans do. You spend one torch each time you go through a flight of stairs. There may be other times when this is done as well. You can use a single torch, Aura of Light or Illuminate to make out your bearings and spot the many dangers in the dungeon. That said, spells are a finite and expensive resource. Any character that is not a Dwarf, will die automatically if your party runs out of light.</p>
+<p>Dwarfs don't need a source of light, however most adventurers do. You spend one torch each time you go through a flight of stairs. There may be other times when this is done as well. You can use a single torch, Aura of Light or Illuminate to make out your bearings and spot the many dangers in the dungeon. That said, spells are a finite and expensive resource. The commotion caused by a sight deprived character is enough to lure all sorts of predatory beasts in your direction and wipe out your party. If any character needs light to see, the entire party will die automatically if it runs out of light.</p>
 <h2 id="leveling-up">Leveling Up</h2>
 <p>The guild levels up characters that successfully complete one of their quests. To level up, players must enter the dungeon, successfully complete the objective, then return to the guild.</p>
 <p><em>There's no XP tracking in this campaign!</em></p>

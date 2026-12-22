@@ -460,16 +460,27 @@ em, figcaption {
 <li><a href="#room-contents">Room Contents</a>
 <ul>
 <li><a href="#room-contents-table">Room Contents Table</a></li>
+<li><a href="#staircase-travels-per-level">Staircase travels per level</a></li>
 </ul>
 </li>
 </ul>
 </li>
 <li><a href="#hazard-dice-and-non-combat-events">Hazard Dice And Non Combat Events</a>
 <ul>
-<li><a href="#non-combat-event">Non Combat Event</a></li>
+<li><a href="#non-combat-event">Non Combat Event</a>
+<ul>
+<li><a href="#revisiting-a-room">Revisiting a Room</a></li>
+<li><a href="#holding-your-position">Holding Your Position</a></li>
+<li><a href="#changing-your-armor">Changing Your Armor</a></li>
+</ul>
+</li>
 <li><a href="#hazard-die-roll">Hazard Die Roll</a>
 <ul>
-<li><a href="#hazard-dice-table">Hazard Dice Table</a></li>
+<li><a href="#hazard-dice-table">Hazard Dice Table</a>
+<ul>
+<li><a href="#if-a-hazard-roll-is-thrown-while-changing-your-armor">If A Hazard Roll Is Thrown While Changing Your Armor</a></li>
+</ul>
+</li>
 <li><a href="#expiration-table">Expiration Table</a></li>
 </ul>
 </li>
@@ -496,7 +507,7 @@ em, figcaption {
 </li>
 <li><a href="#finding-secret-doors">Finding Secret Doors</a></li>
 <li><a href="#searching--secret-door-detection">Searching &amp; Secret Door Detection</a></li>
-<li><a href="#locks">Locks</a></li>
+<li><a href="#picking-locks">Picking Locks</a></li>
 <li><a href="#treasure">Treasure</a>
 <ul>
 <li><a href="#treasure-table">Treasure Table</a></li>
@@ -507,8 +518,6 @@ em, figcaption {
 <li><a href="#weapons-table">Weapons Table</a></li>
 <li><a href="#armor-table">Armor Table</a></li>
 <li><a href="#scrolls-table">Scrolls Table</a></li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
@@ -532,13 +541,15 @@ em, figcaption {
 </ul>
 </li>
 </ul>
+</li>
+</ul>
 <h2 id="room-layout">Room layout</h2>
 <figure>
   <center><img src="../Images/navigation.png" height="300" alt="You see three very distinct doors before you. One ornate, one made of iron, the other a basic yet sturdy reinforced wooden door."></center>
-  <i><center><figcaption>Room sizes vary, but they can be considered of sufficient size for most tactical enterprises from area effects to skirmishes to navigation within a short span of time.</figcaption></center></i>
+  <i><center><figcaption>Rooms vary in size, shape, and form. One room may be a cave, another a hall in an underground city. But a room can be considered of sufficient size for most tactical enterprises from area effects to skirmishes to navigation within a short span of time. And their layout, representative of tactical possibilities.</figcaption></center></i>
 </figure>
 <p>For simplicity, rooms are described from the perspective of the entrance. An exit towards the front is considered &quot;Door 1&quot; or more concisely D1 (regardless of whether there is a door or just an open cave). To the left, is D2 and to the right is D3. Some exits can be seen in plain sight but some are hidden, these are depicted as Secret or S (S1, S2 or S3).</p>
-<p>Roll a d6 to discover the room layout:</p>
+<p>Roll a <em>d6</em> to discover the room layout:</p>
 <ol>
 <li>All doors open</li>
 </ol>
@@ -631,16 +642,63 @@ D2     *
 </tr>
 </tbody>
 </table>
+<ul>
+<li>Keep in mind that at least on the first levels, you may run into a flight of stairs a bit earlier, <a href="#staircase-travels-per-level">see staircases per level</a>.</li>
+</ul>
+<h4 id="staircase-travels-per-level">Staircase travels per level</h4>
+<p>Staircases are easier to find near the surface but it gets harder as you descend. On the first floors, adventurers are guaranteed to find a staircase after exploring for a while, as you can see in the table below:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Staring Dungeon Level</strong></th>
+<th><strong>Destination Dungeon Level</strong></th>
+<th><strong>Maximum number of rooms</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0th</td>
+<td>1st</td>
+<td>6 + 1d6</td>
+</tr>
+<tr>
+<td>1st</td>
+<td>2nd</td>
+<td>6 + 2d6</td>
+</tr>
+<tr>
+<td>2nd</td>
+<td>3rd</td>
+<td>8 + 2d6</td>
+</tr>
+</tbody>
+</table>
+<p>Descent from level <em>3</em> onward can only be requires an exact staircase roll to reveal the way down.</p>
 <h2 id="hazard-dice-and-non-combat-events">Hazard Dice And Non Combat Events</h2>
-<p>Hazard dice depict the dangerous nature of the dungeon, thrown after 4 non combat events.</p>
+<p>Hazard dice depict the dangerous nature of the dungeon, thrown after 4 non-combat events.</p>
 <h3 id="non-combat-event">Non Combat Event</h3>
-<p>Represent a sizable lapse of time spent out combat in a dungeon. Non Combat events are:</p>
+<p>Represent a sizable lapse of time spent out combat in a dungeon. Non-Combat events are:</p>
 <ul>
 <li>Revisiting a room</li>
+<li>Holding Your Position</li>
+<li>Changing Your Armor*</li>
 <li>Searching</li>
 <li>Picking a lock</li>
 </ul>
-<p>Whenever a trap is sprung, a combat initiated or a hazard die is thrown, the non combat event count goes back to 0.</p>
+<p>Whenever a trap is sprung, a combat initiated or a hazard die is thrown, the non-combat event count goes back to 0.</p>
+<h4 id="revisiting-a-room">Revisiting a Room</h4>
+<p>Adventurers will be forced at times to revisit a location. Most of the time, all perils will have been faced or will at least have notes on the lingering dangers that await there. However, the underground is not a safe place by any means. Perhaps other dwellers have made that place their home, or you find yourself meeting someone taking a brief respite from harm. In any case, time spent beneath the surface can invite calamity so it's best to keep alert.</p>
+<h4 id="holding-your-position">Holding Your Position</h4>
+<p>Sometimes it's necessary to take make preparations, take a brief pause or let someone else take the mantle.</p>
+<p>An adventurer can choose to do the following when holding their position:</p>
+<ul>
+<li>Change gear: They can equip weapons, helmets or shields. Changing from ranged to melee or vice-versa. This brief window of time is used to secure the possessions properly.</li>
+<li>Use items, spells and skills: They are free to use any number of items, spells or skills they wish.</li>
+<li>Exchange items with one party member: The current character can exchange any one number of items with one of its party members (it takes time to ruffle through your belongings, exchange between two characters will require spending two turns holding positions).</li>
+</ul>
+<h4 id="changing-your-armor">Changing Your Armor</h4>
+<p>Armor exchange takes time, and carries a certain amount of risk. Doing so will take twice as long as any of the activities mentioned in the &quot;Holding Your Position&quot; section. However, this may be a good idea if the upgrade is substantial or you're running into storage space issues.</p>
+<p>To exchange your current armor for another in your inventory, you must ask permission for the next player to cede its turn. It will take both turns to do this, and you can consider that the other player is helping you. This process counts as 2 non-combat events, and can trigger a hazard die roll. In which case, see the section below.</p>
 <h3 id="hazard-die-roll">Hazard Die Roll</h3>
 <p>Hazard Die Rolls depict events that take you by surprise when things seemed otherwise peaceful in the dungeon.</p>
 <h4 id="hazard-dice-table">Hazard Dice Table</h4>
@@ -678,6 +736,13 @@ D2     *
 </tr>
 </tbody>
 </table>
+<h5 id="if-a-hazard-roll-is-thrown-while-changing-your-armor">If A Hazard Roll Is Thrown While Changing Your Armor</h5>
+<p>Should a character be in the middle of exchanging its armor during a hazard event...</p>
+<ul>
+<li>Combat: In case of combat that character will be incapacitated for 2 rounds then fight with a -1 penalty to <em>dex_save</em> and <em>AC</em> as it was unable to prepare for the fight properly.</li>
+<li>Trap: In case of a trap being set off, that character automatically fails.</li>
+</ul>
+<p>After the hazard, an additional non-combat event will be spent as the character finishes getting its equipment ready.</p>
 <h4 id="expiration-table">Expiration Table</h4>
 <p>An item in your possession expired, roll expiration table below to find out which:</p>
 <table>
@@ -750,14 +815,6 @@ D2     *
 <td>3</td>
 <td>5 or greater</td>
 </tr>
-<tr>
-<td>4</td>
-<td>6 or greater</td>
-</tr>
-<tr>
-<td>5</td>
-<td>6 or greater</td>
-</tr>
 </tbody>
 </table>
 <h3 id="traps-table">Traps Table</h3>
@@ -826,7 +883,7 @@ D2     *
 </tr>
 </tbody>
 </table>
-<p>From Level 2 onwards, a sprung Magic Trap makes the room inaccessible.</p>
+<p>From Level 2 onward, a sprung Magic Trap makes the room inaccessible.</p>
 <h4 id="gas-trap">Gas Trap</h4>
 <p>The entrance and one of the doors slam shut, then you hear a loud whistle. Noxious gas floods the room, escape via another open door, locate a secret door or disable the trap. Each round you spend in this room...</p>
 <table>
@@ -913,7 +970,7 @@ D2     *
 </tr>
 </tbody>
 </table>
-<p>A level 4 pressure plate permanently makes a room deadly, otherwise discerning adventurers simply avoid stepping on the plate.</p>
+<p>Discerning adventurers simply avoid stepping on the plate.</p>
 <h4 id="dart-trap">Dart Trap</h4>
 <p>Darts shoot out of the walls, roll a <em>dex save</em> or suffer their effects.                             |</p>
 <table>
@@ -967,7 +1024,7 @@ D2     *
 </tr>
 <tr>
 <td>3</td>
-<td>Roll a <em>dex save</em> to avoid the trap or receive <em>3d6+3</em> HP damage, your character is <em>sprained</em> and you expend 1 non combat event escaping.</td>
+<td>Roll a <em>dex save</em> to avoid the trap or receive <em>3d6+3</em> HP damage, your character is <em>sprained</em> and you expend 1 non-combat event escaping.</td>
 </tr>
 </tbody>
 </table>
@@ -975,14 +1032,11 @@ D2     *
 <h2 id="finding-secret-doors">Finding Secret Doors</h2>
 <p>To find a secret door, you must roll a magic save. Elven keen senses give them an additional advantage gaining <em>+2</em> on detection of secret doors; if the elf has no status ailments, it can ignore the <em>+2</em> and choose to roll an additional d6 instead.</p>
 <h2 id="searching--secret-door-detection">Searching &amp; Secret Door Detection</h2>
-<ul>
-<li><strong>Searching</strong>: Characters detect secrets based on a die roll that must be greater than <em>(dungeon_level+1)</em>. Elves get a re-roll when detecting secrets, Rangers and Rogues get a <em>+1</em> to their role.</li>
-</ul>
-<p>Searching is performed when attempting to Detect a Secret Doors. This is done in a similar manner to disabling a trap, a player must roll a d6 roll greater than <em>(dungeon_level+1)</em> with 1 always being failure and 6 always being a success. Elves and Ranger/Rogues bonuses are cumulative (an Elf Rogue gets a <em>+2</em>).</p>
-<p>The process of searching is slow and counts as traversing a room for the purposes of hazard dice rolls.</p>
-<h2 id="locks">Locks</h2>
-<p>To pick a lock a player must roll a d6 roll greater than <em>(dungeon_level+1)</em> with 1 always being failure and 6 always being a success. Rogues and Brownies gain a <em>+1</em> to lock picking rolls. A Brownie Rogue gets a <em>+2</em> to lock picking rolls.</p>
-<p>The process of picking a lock counts takes time and counts as traversing a room for the purposes of hazard dice rolls.</p>
+<p>Searching also known as Detecting Secrets is performed when attempting to Detect a Secret Door. This is done in a similar manner to disabling a trap, a player must roll a <em>d6</em> roll greater than <em>(dungeon_level+1)</em> with <em>1</em> always being failure and <em>6</em> always being a success. Elves and Rogues gain a <em>+1</em> to search; these two bonuses are cumulative (an Elf Rogue gets a <em>+2</em>).</p>
+<p>The process of searching is slow and counts as a non-combat event.</p>
+<h2 id="picking-locks">Picking Locks</h2>
+<p>To pick a lock a player must roll a <em>d6</em> roll greater than <em>(dungeon_level+1)</em> with <em>1</em> always being failure and <em>6</em> always being a success. Rogues and Brownies gain a <em>+1</em> to lock picking rolls. A Brownie Rogue gets a <em>+2</em> to lock picking rolls.</p>
+<p>The process of picking a lock takes time and counts as a non-combat event.</p>
 <p>Also Picking a lock consumes a lock-pickers kit.</p>
 <h2 id="treasure">Treasure</h2>
 <p>Fortune favors the bold. Adventurers will find something in those chests that more or less matches what they need.</p>
@@ -1078,7 +1132,7 @@ D2     *
 </tr>
 </tbody>
 </table>
-<p><em>Tables for each category of item you can find in the table above are outlined below, roll a d6 to see which item you found.</em></p>
+<p><em>Tables for each category of item in the table above are outlined below, roll a d6 to see which item you found.</em></p>
 <h5 id="weapons-table">Weapons Table</h5>
 <p>Roll a d6 to see which weapon you found inside the treasure:</p>
 <table>
@@ -1204,13 +1258,13 @@ D2     *
 </table>
 <p><em>Each of these scrolls can be consumed or learned upon reaching the surface.</em></p>
 <h3 id="stairs">Stairs</h3>
-<p>You reached a flight of stairs, however upon descending you may find any sort of passages. Regardless, once you exit, you reach a lower level.</p>
+<p>You reached a flight of stairs, should you decide to travel through them, you may find any sort of passages. Regardless, once you've ventured through a staircase, you'll have reached another level.</p>
 <figure>
   <center><img src="../Images/stairs.png" height="300" alt="This flight of stairs connects to a network of staircases."></center>
-  <i><center><figcaption>This party has run into a massive hub of staircases. Most flights of stairs lead straight down, but it's impossible to anticipate a staircase layout.</figcaption></center></i>
+  <i><center><figcaption>This party has run into a massive hub of staircases. Most flights of stairs lead straight up or down, but it's impossible to anticipate a staircase layout.</figcaption></center></i>
 </figure>
-<p>Once the stairs have been found you instinctively go down (you can choose to go back up the next turn, but first you descend). Then roll a d6:</p>
-<p><em>Note that traversing a flight of stairs counts as traversing a room for the purposes of hazard dice rolls. Though this comes into effect after reaching your destination.</em></p>
+<p>If you choose to traverse these stairs, roll a <em>d6</em>, and use Stairs Table to find out what you discovered in your travels:</p>
+<p><em>Note that traversing a flight of stairs counts as traversing a room for the purposes of hazard dice rolls. Though this comes into effect after reaching your destination. In short you have your first non-combat event on the new floor.</em></p>
 <h4 id="stairs-table">Stairs Table</h4>
 <table>
 <thead>
@@ -1307,13 +1361,13 @@ D2     *
 <blockquote>
 <p>Greetings! It's a pleasure to meet such fine people in these depths, and I'm fortunate to have an assortment of goods at your disposal...</p>
 </blockquote>
-<p>The merchant puts the backpack on the floor and soon has an improptu shop all laid out neatly (it's evident there's a lot of practice behind this).</p>
+<p>The merchant puts the backpack on the floor and soon has an impromptu shop all laid out neatly (it's evident there's a lot of practice behind this).</p>
 <p>The wares sold are the same as the surface but at twice the price. Still, the travel expenses are to be expected, oh and the pay for your items is exactly the same as the surface ... now why isn't this double?</p>
 <p>Once you made your shopping you wave goodbye and move. You reach reach an empty room, see above.</p>
 <h4 id="reached-a-decadent-holy-shrine">Reached A Decadent Holy Shrine</h4>
 <p>This shrine has seen better days. It can protect you while you rest, but it can only do so once. Do you want to do it now or on your way back? If you do, you consume one of your rations.</p>
 <p>Regardless you will exit to an empty room. If you choose to wait, be sure to make a note of the shrine as well as the stairs on that room.</p>
 <h4 id="reached-a-vibrant-holy-shrine">Reached A Vibrant Holy Shrine</h4>
-<p>You are a lucky traveller. You can rest freely here, and it will be waiting for you to rest as many times as needed. Just keep in mind, that it will not provide you with rations (you consume rations each time you rest, or get no benefits from it) and you should be fine. Naturally, this leads to an empty room below, be sure to make a note of the vibrant shrine as well as the stairs on that room.</p>
+<p>You are a lucky traveler. You can rest freely here, and it will be waiting for you to rest as many times as needed. Just keep in mind, that it will not provide you with rations (you consume rations each time you rest, or get no benefits from it) and you should be fine. Naturally, this leads to an empty room below, be sure to make a note of the vibrant shrine as well as the stairs on that room.</p>
 </body>
 </html>

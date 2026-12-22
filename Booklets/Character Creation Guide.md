@@ -83,7 +83,7 @@ em, figcaption {
   color:rgb(71, 40, 4);
 }
 
-</style>
+</style> -->
 
 # Character Creation Guide
 
@@ -91,97 +91,97 @@ This reference guide provides an explanation on how to create your characters wi
 
 All characters combine their species with their profession, something the great sage Gigax calls Races & Classes.
 
-<div class="page"/> -->
+<div class="page"/>
 
 ## Table of Contents
 
-- [Base stats](#base-stats)
-  - [HP](#hp)
-  - [Armor Class](#armor-class)
-  - [Saves](#saves)
-  - [Money](#money)
-  - [Inventory](#inventory)
-  - [Starting Gear](#starting-gear)
-- [Races](#races)
-  - [Brownie](#brownie)
-    - [Brownie Saves](#brownie-saves)
-    - [Brownie Classes](#brownie-classes)
-    - [Brownie Gear](#brownie-gear)
-    - [Brownie Special Feature - Lock Picking](#brownie-special-feature---lock-picking)
-    - [Brownie Special Feature - Talk To Animals](#brownie-special-feature---talk-to-animals)
-    - [Brownie Special Feature - Frail Body](#brownie-special-feature---frail-body)
-    - [Brownie Special Feature - Hard To Hit](#brownie-special-feature---hard-to-hit)
-      - [Brownie Special Feature - Attack At A Distance](#brownie-special-feature---attack-at-a-distance)
-  - [Dwarf](#dwarf)
-    - [Dwarf Saves](#dwarf-saves)
-    - [Dwarf Gear](#dwarf-gear)
-    - [Dwarf Classes](#dwarf-classes)
-    - [Dwarf Special Feature - Poison Immunity](#dwarf-special-feature---poison-immunity)
-    - [Dwarf Special Feature - Dwarven Resilience](#dwarf-special-feature---dwarven-resilience)
-    - [Dwarf Special Feature - See In The Dark](#dwarf-special-feature---see-in-the-dark)
+* [Base stats](#base-stats)
+  * [HP](#hp)
+  * [Armor Class](#armor-class)
+  * [Saves](#saves)
+  * [Money](#money)
+  * [Inventory](#inventory)
+  * [Starting Gear](#starting-gear)
+* [Races](#races)
+  * [Brownie](#brownie)
+    * [Brownie Saves](#brownie-saves)
+    * [Brownie Classes](#brownie-classes)
+    * [Brownie Gear](#brownie-gear)
+    * [Brownie Special Feature - Lock Picking](#brownie-special-feature---lock-picking)
+    * [Brownie Special Feature - Talk To Animals](#brownie-special-feature---talk-to-animals)
+    * [Brownie Special Feature - Frail Body](#brownie-special-feature---frail-body)
+    * [Brownie Special Feature - Hard To Hit](#brownie-special-feature---hard-to-hit)
+    * [Brownie Special Feature - Attack At A Distance](#brownie-special-feature---attack-at-a-distance)
+  * [Dwarf](#dwarf)
+    * [Dwarf Saves](#dwarf-saves)
+    * [Dwarf Gear](#dwarf-gear)
+    * [Dwarf Classes](#dwarf-classes)
+    * [Dwarf Special Feature - Poison Immunity](#dwarf-special-feature---poison-immunity)
+    * [Dwarf Special Feature - Dwarven Resilience](#dwarf-special-feature---dwarven-resilience)
+    * [Dwarf Special Feature - See In The Dark](#dwarf-special-feature---see-in-the-dark)
 
 <div class="page"/>
 
-  - [Elf](#elf)
-    - [Elf Saves](#elf-saves)
-    - [Elf Classes](#elf-classes)
-    - [Elf Gear](#elf-gear)
-    - [Elf Special Feature - Resist Mental Manipulation](#elf-special-feature---resist-mental-manipulation)
-    - [Elf Special Feature - Keen Senses](#elf-special-feature---keen-senses)
-    - [Elf Special Feature - Keen Marksmanship](#elf-special-feature---keen-marksmanship)
-  - [Human](#human)
-    - [Human Saves](#human-saves)
-    - [Human Classes](#human-classes)
-    - [Human Gear](#human-gear)
-    - [Human Special Feature - Manifestation Of Will Power](#human-special-feature---manifestation-of-will-power)
-      - [Re-Roll Dice](#re-roll-dice)
-    - [Human Special Feature - Mind Over Body](#human-special-feature---mind-over-body)
-    - [Human Special Feature - Human Perseverance](#human-special-feature---human-perseverance)
-    - [Human Special Feature - Human Intuition](#human-special-feature---human-intuition)
-    - [Human Special Feature - Inspiring Determination](#human-special-feature---inspiring-determination)
+  * [Elf](#elf)
+    * [Elf Saves](#elf-saves)
+    * [Elf Classes](#elf-classes)
+    * [Elf Gear](#elf-gear)
+    * [Elf Special Feature - Resist Mental Manipulation](#elf-special-feature---resist-mental-manipulation)
+    * [Elf Special Feature - Keen Senses](#elf-special-feature---keen-senses)
+    * [Elf Special Feature - Keen Marksmanship](#elf-special-feature---keen-marksmanship)
+  * [Human](#human)
+    * [Human Saves](#human-saves)
+    * [Human Classes](#human-classes)
+    * [Human Gear](#human-gear)
+    * [Human Special Feature - Manifestation Of Will Power](#human-special-feature---manifestation-of-will-power)
+      * [Re-Roll Dice](#re-roll-dice)
+    * [Human Special Feature - Mind Over Body](#human-special-feature---mind-over-body)
+    * [Human Special Feature - Human Perseverance](#human-special-feature---human-perseverance)
+    * [Human Special Feature - Human Intuition](#human-special-feature---human-intuition)
+    * [Human Special Feature - Inspiring Determination](#human-special-feature---inspiring-determination)
 
 <div class="page"/>
 
-- [Classes](#classes)
-  - [Fighter](#fighter)
-    - [Fighter Gear](#fighter-gear)
-    - [Fighter Boon - Enhanced Swordsmanship](#fighter-boon---enhanced-swordsmanship)
-    - [Fighter Boon - Deadlier Combat](#fighter-boon---deadlier-combat)
-    - [Fighter Boon - Attack Frenzy](#fighter-boon---attack-frenzy)
-    - [Fighter Boon - Battlefield Resilience](#fighter-boon---battlefield-resilience)
-    - [Fighter Boon - Overwhelming Blow](#fighter-boon---overwhelming-blow)
-  - [Healer](#healer)
-    - [Healer Gear](#healer-gear)
-    - [Healer Boon - Innate Use Of Magic](#healer-boon---innate-use-of-magic)
-    - [Healer Boon - Party Focused Scroll \& Wand Casting](#healer-boon---party-focused-scroll--wand-casting)
-    - [Healer Boon - Improved Mending](#healer-boon---improved-mending)
-    - [Healer Boon - Enhanced Antibodies](#healer-boon---enhanced-antibodies)
-    - [Healer Boon - Potion Mixer](#healer-boon---potion-mixer)
-    - [Healer Boon - Expert Field Medic](#healer-boon---expert-field-medic)
-    - [Healer Boon - Knowledge Of Anesthetics](#healer-boon---knowledge-of-anesthetics)
-    - [Healer Spell List](#healer-spell-list)
-  - [Mage](#mage)
-    - [Mage Gear](#mage-gear)
-    - [Mage Boon - Universal Scroll \& Wand Casting](#mage-boon---universal-scroll--wand-casting)
-    - [Mage Boon - Magic Scholar](#mage-boon---magic-scholar)
-    - [Mage Boon - Magical Attunement](#mage-boon---magical-attunement)
-    - [Mage Spell List](#mage-spell-list)
+* [Classes](#classes)
+  * [Fighter](#fighter)
+    * [Fighter Gear](#fighter-gear)
+    * [Fighter Boon - Enhanced Swordsmanship](#fighter-boon---enhanced-swordsmanship)
+    * [Fighter Boon - Deadlier Combat](#fighter-boon---deadlier-combat)
+    * [Fighter Boon - Attack Frenzy](#fighter-boon---attack-frenzy)
+    * [Fighter Boon - Battlefield Resilience](#fighter-boon---battlefield-resilience)
+    * [Fighter Boon - Overwhelming Blow](#fighter-boon---overwhelming-blow)
+  * [Healer](#healer)
+    * [Healer Gear](#healer-gear)
+    * [Healer Boon - Innate Use Of Magic](#healer-boon---innate-use-of-magic)
+    * [Healer Boon - Party Focused Scroll Casting](#healer-boon---party-focused-scroll-casting)
+    * [Healer Boon - Improved Mending](#healer-boon---improved-mending)
+    * [Healer Boon - Enhanced Antibodies](#healer-boon---enhanced-antibodies)
+    * [Healer Boon - Potion Mixer](#healer-boon---potion-mixer)
+    * [Healer Boon - Expert Field Medic](#healer-boon---expert-field-medic)
+    * [Healer Boon - Knowledge Of Anesthetics](#healer-boon---knowledge-of-anesthetics)
+    * [Healer Spell List](#healer-spell-list)
+  * [Mage](#mage)
+    * [Mage Gear](#mage-gear)
+    * [Mage Boon - Universal Scroll Casting](#mage-boon---universal-scroll-casting)
+    * [Mage Boon - Magic Scholar](#mage-boon---magic-scholar)
+    * [Mage Boon - Magical Attunement](#mage-boon---magical-attunement)
+    * [Mage Spell List](#mage-spell-list)
 
 <div class="page"/>
 
-  - [Paladin](#paladin)
-    - [Paladin Gear](#paladin-gear)
-    - [Paladin Boon - Resistant to Evil](#paladin-boon---resistant-to-evil)
-    - [Paladin Boon - Holy Aura](#paladin-boon---holy-aura)
-    - [Paladin Boon - Armor of Purity](#paladin-boon---armor-of-purity)
-    - [Paladin Boon - Channel Divine Favor](#paladin-boon---channel-divine-favor)
-    - [Paladin Boon - Purity Of Body](#paladin-boon---purity-of-body)
-    - [Paladin Boon - Radiant Health](#paladin-boon---radiant-health)
-    - [Paladin Boon - Call For Battle](#paladin-boon---call-for-battle)
-    - [Paladin Boon - Preserve Good](#paladin-boon---preserve-good)
-    - [Paladin Boon - Rigid Resilience](#paladin-boon---rigid-resilience)
-    - [Paladin Boon - Inflexible Diplomacy](#paladin-boon---inflexible-diplomacy)
-    - [Paladin Boon - Self Sacrifice](#paladin-boon---self-sacrifice)
+  * [Paladin](#paladin)
+    * [Paladin Gear](#paladin-gear)
+    * [Paladin Boon - Resistant to Evil](#paladin-boon---resistant-to-evil)
+    * [Paladin Boon - Holy Aura](#paladin-boon---holy-aura)
+    * [Paladin Boon - Armor of Purity](#paladin-boon---armor-of-purity)
+    * [Paladin Boon - Channel Divine Favor](#paladin-boon---channel-divine-favor)
+    * [Paladin Boon - Purity Of Body](#paladin-boon---purity-of-body)
+    * [Paladin Boon - Radiant Health](#paladin-boon---radiant-health)
+    * [Paladin Boon - Call For Battle](#paladin-boon---call-for-battle)
+    * [Paladin Boon - Preserve Good](#paladin-boon---preserve-good)
+    * [Paladin Boon - Rigid Resilience](#paladin-boon---rigid-resilience)
+    * [Paladin Boon - Inflexible Diplomacy](#paladin-boon---inflexible-diplomacy)
+    * [Paladin Boon - Self Sacrifice](#paladin-boon---self-sacrifice)
   * [Ranger](#ranger)
     * [Ranger Gear](#ranger-gear)
     * [Ranger Boon - Adept Explorer](#ranger-boon---adept-explorer)
@@ -194,6 +194,9 @@ All characters combine their species with their profession, something the great 
     * [Ranger Boon - AntiVenom Treatment](#ranger-boon---antivenom-treatment)
     * [Ranger Boon - Animal Empathy](#ranger-boon---animal-empathy)
     * [Ranger Boon - Ranger Reconnaissance](#ranger-boon---ranger-reconnaissance)
+
+<div class="page"/>
+
   * [Rogue](#rogue)
     * [Rogue Gear](#rogue-gear)
     * [Rogue Boon - Expert Explorer](#rogue-boon---expert-explorer)
@@ -230,15 +233,15 @@ A save is thrown when an extraordinary feat must be accomplished (such as avoidi
 
 All characters have 3 types of saves:
 
-- **Body**: Used for resisting (fort), as well as raw physical prowess (strength).
-- **Dex**: Dexterity saves are used for acrobatics, fine motor skills, sneaking and other skills that require fine control over the body or quick reaction.
-- **Magic**: Magic saves are used for magical attunement when resisting or tapping into magic as well as transcendental experiences such as spiritual, will power, intellectual, etc.
+* **Body**: Used for resisting (fort), as well as raw physical prowess (strength).
+* **Dex**: Dexterity saves are used for acrobatics, fine motor skills, sneaking and other skills that require fine control over the body or quick reaction.
+* **Magic**: Magic saves are used for magical attunement when resisting or tapping into magic as well as transcendental experiences such as spiritual, will power, intellectual, etc.
 
 *The baseline for all saves is 4.*
 
 When asked to roll for a save a *d6* is thrown, if the value is equal to or greater than the character's save the save is successful otherwise it fails.
 
-While saves generally require a roll of 4 or greater, some races have bonuses and penalties that will change this amount. So be sure to account for these bonuses and penalties in your character sheet.
+While saves generally require a roll of *4* or greater, some races have bonuses and penalties that will change this amount. So be sure to account for these bonuses and penalties in your character sheet.
 
 ### Money
 
@@ -256,10 +259,10 @@ You start out with 5 torches and rations.
 
 There are 4 races of adventurers available:
 
-- Brownie
-- Dwarf
-- Elf
-- Human
+* [Brownie](#brownie)
+* [Dwarf](#dwarf)
+* [Elf](#elf)
+* [Human](#human)
 
 Each has its own strengths and weaknesses and all have something valuable to contribute.
 
@@ -274,7 +277,7 @@ Brownies are shorter than dwarfs and about as slender as elves.
 
 #### Brownie Saves
 
-Brownies are more fragile than the other races, they take *+1* penalty on *body saves* (meaning you must roll 5 or higher to succeed on a body save), but get a *-1* boon on *dex saves* (meaning rolling a 3 or higher is a successful dex save).
+Brownies are more fragile than the other races, they take *+1* penalty on *body saves* (meaning you must roll 5 or higher to succeed on a body save), but get a *-1* boon on *dex saves* (meaning rolling a *3* or higher is a successful dex save).
 
 <div class="page"/>
 
@@ -306,7 +309,7 @@ Their bodies are somewhat fragile starting with *+1 HP* instead of *+3HP*, and d
 
 Given their smaller stature they are very hard to actually hit by an opponent, starting with a *+1 AC* and gaining an additional *+1 AC* per level.
 
-##### Brownie Special Feature - Attack At A Distance
+#### Brownie Special Feature - Attack At A Distance
 
 Using a bow grants them an additional *1 AC* on top of ranged weapon bonuses.
 
@@ -354,7 +357,7 @@ Dwarfs don't need to use torches to see (technically a purely dwarven party woul
   <i><center><figcaption>Elves have many innate advantages that could be beneficial to a party.</figcaption></center></i>
 </figure>
 
-Dextrous and magically inclined but not as resilient as humans.
+Dexterous and magically inclined but not as resilient as humans.
 
 #### Elf Saves
 
@@ -378,7 +381,7 @@ Elven keen senses give them an edge when detecting secrets. Elves get a *+1* to 
 
 #### Elf Special Feature - Keen Marksmanship
 
-Elven keen senses give them an edge when wielding a ranged weapon gaining [an accuracy on par with two handed weapon wielders](#two-handed-weapons-accuracy).
+Elven keen senses give them an edge when wielding a ranged weapon gaining an accuracy on par with two handed weapon wielders.
 
 <div class="page"/>
 
@@ -421,8 +424,8 @@ Humans start with a single *re-roll* dice, but gain an additional dice every two
 
 Once a *re-roll* dice dice has been expended, you can recover them in two ways:
 
-- *resting*: recovers 1 spent *re-roll* dice.
-- *leaving the dungeon*: returning to the surface recovers all spent dice.
+* *resting*: recovers 1 spent *re-roll* dice.
+* *leaving the dungeon*: returning to the surface recovers all spent dice.
 
 <div class="page"/>
 
@@ -440,7 +443,7 @@ When a human makes a save roll of *6*, they have a *+1* to saves of that nature 
 
 #### Human Special Feature - Inspiring Determination
 
-When a human lands a [critical attack](#critical-attack), for the rest of round other characters add a +1 to (character_level) die they roll.
+When a human lands a *critical attack*, for the rest of round other characters add a *+1* to *(character_level)* die they roll.
 
 <div class="page"/>
 
@@ -475,7 +478,7 @@ Upon defeating an enemy they can strike another target that same round (two atta
 
 #### Fighter Boon - Battlefield Resilience
 
-Fighters gain an additional *+3 HP* on level 1, and an additional *+1 HP* every odd level (3, 5, etc).
+Fighters gain an additional *+3 HP* on *character_level* 1, and an additional *+1 HP* every odd level (3, 5, etc).
 
 #### Fighter Boon - Overwhelming Blow
 
@@ -495,15 +498,15 @@ Healers are able to use any armor they find, however they can't use 2 handed wea
 
 Healers know all Healer spells from the start and can cast them from any slot at any given time.
 
-#### Healer Boon - Party Focused Scroll & Wand Casting
+#### Healer Boon - Party Focused Scroll Casting
 
-Healers can use mage scrolls, however they can only use scrolls that target other party members.
+Healers can use mage scrolls and wands, however they can only use scrolls that target their allies.
 
 #### Healer Boon - Improved Mending
 
 Healers heal *(1+character_level)* HP each time they use a bandage, and gain a +*(character_level)/2* bonus when using an antidote to neutralize poison.
 
-Additionally,from level 2 onwards healers heal an additional *+(character_level/2)d6* HP when using a Healing Potion.
+Additionally, from level 2 onward healers heal an additional *+(character_level/2)d6* HP when using a Healing Potion.
 
 #### Healer Boon - Enhanced Antibodies
 
@@ -525,11 +528,11 @@ Upon reaching level 3, a Healer has mastered sleeping potions and can use them a
 
 #### Healer Spell List
 
-- **Heal party**: Heals all members *(character_level+1)d6/2* HP in a room.
-- **Aura of light**: Allows the party to see in the dark for *((character_level)/2+1)* floors, providing illumination, additionally it grants the party +*(character_level/2+1)* AC vs undead.
-- **Purify**: Neutralizes poison, heals sickness and reverses expiration to a character's items.
-- **See hidden**: Adds a *+2* to a detect secret entrance or trap rolls.
-- **Enhanced Alacrity**: Provides the party a *+1* to dex rolls and reduces miss die roll by one for one encounter (can be used for traps or other similar events).
+* **Heal party**: Restores *(character_level+1)d6/2* HP to all allies in a room.
+* **Aura of light**: Allows the party to see in the dark for *((character_level)/2+1)* floors, providing illumination, additionally it grants the party +*(character_level/2+1)* AC vs evil.
+* **Purify**: Neutralizes poison, heals sickness and reverses expiration to a character's items (all effects apply at once).
+* **See hidden**: Adds a *+2* to party members search and trap disablement rolls, lasting for the traversal of *2*(character_level+1)* rooms. Revisited rooms count. Dispels when traversing a staircase.
+* **Enhanced Alacrity**: Provides the party a *+1* to dex rolls and reduces miss die roll by one for one encounter (can be used for trap saves or other similar events). This special spell is done instantly and can be performed out of turn on request from a party member.
 
 <div class="page"/>
 
@@ -550,7 +553,7 @@ While extremely versatile and powerful, Mages require preparing ahead of time. T
 
 Mages are unable to use 2 handed weapons, and they can only equip Bringadines as armor.
 
-#### Mage Boon - Universal Scroll & Wand Casting
+#### Mage Boon - Universal Scroll Casting
 
 Mages can use any scroll to cast a spell. However using a scroll consumes it.
 
@@ -566,34 +569,40 @@ Due to their mastery of magic, Mages can re-roll *magic save* die that land on o
 
 #### Mage Spell List
 
-- **Invigorate**: Increases the party's melee & ranged combat output by +*character_level* for the rest of the battle.
-  - Both Mages & Healers can read a scroll with this spell.
+* **Invigorate**: Increases the party's melee & ranged combat output by +*character_level* for the rest of the battle.
+  * Both Mages & Healers can read a scroll with this spell.
 
 <div class="page"/>
 
-- **Protection**: Increases the party's Armor Class by +*character_level* for the rest of the battle.
-  - Both Mages & Healers can read a scroll with this spell.
-- **Restore Vitality**: Target recovers *(character_level)d6* HP.
-  - Both Mages & Healers can read a scroll with this spell.
-- **Revive**: Resurrects a fallen character to *(1d6+character_level+1)* HP.
-  - Unless the party is at a rest spot, it requires a magic save to succeed.
-  - Scrolls of this spell are rare, and can only be found in special chests and sold by magical/special item vendors.
-  - Both Mages & Healers can read a scroll with this spell.
-- **Fireball**: Launches an exploding ball of fire damaging all monsters in the room by *((1+character_level)d6)/2+character_level*.
-  - Half damage on monster save, which is a roll of *(2+character_level-dungeon_level)*.
-  - Only Mages can read a scroll with this spell.
-- **Illuminate**: Can be used instead of torches to illuminate your surroundings.
-  - Lasts for *(character_level)* dungeon levels, meaning the entire way in or the entire way out.
-  - Dispels upon resting.
-  - Only Mages can read a scroll with this spell.
+* **Protection**: Increases the party's Armor Class by +*character_level* for the rest of the battle.
+  * Both Mages & Healers can read a scroll with this spell.
+* **Restore Vitality**: Target recovers *(character_level)d6* HP.
+  * Both Mages & Healers can read a scroll with this spell.
+* **Revive**: Resurrects a fallen character to *(1d6+character_level+1)* HP.
+  * Unless the party is at a rest spot, it requires a magic save to succeed.
+  * Scrolls of this spell are rare, and can only be found in special chests and sold by magical/special item vendors.
+  * Both Mages & Healers can read a scroll with this spell.
+* **Fireball**: Launches an exploding ball of fire damaging all susceptible monsters in the room by *((1+character_level)d6)/2+character_level*.
+  * On a critical attack, susceptible monsters must roll a save or receive half damage for *(character_level+1-dungeon_level)* turns.
+  * Half damage on monster save.
+  * Only Mages can read a scroll with this spell.
+* **Illuminate**: Can be used instead of torches to illuminate your surroundings.
+  * Lasts for *(character_level)* dungeon levels, meaning the entire way in or the entire way out.
+  * Dispels upon resting.
+  * Only Mages can read a scroll with this spell.
 
 <div class="page"/>
 
-- **Invisibility**: Target is invisible for 3 rounds, meaning they get no damage from melee or ranged enemy attacks.
-  - Rogues automatically perform sneak attacks when their target is susceptible.
-  - Only Mages can read a scroll with this spell.
-- **Stop**: Target remains immobilized for *(character_level-dungeon_level+1)* turns.
-  - Only Mages can read a scroll with this spell.
+* **Invisibility**: Target is invisible for 3 rounds, meaning they get no damage from melee or ranged enemy attacks.
+  * Rogues automatically perform sneak attacks when their target is susceptible.
+  * Only Mages can read a scroll with this spell.
+* **Stop**: Target remains immobilized for *(character_level-dungeon_level+1)* turns.
+  * Only Mages can read a scroll with this spell.
+* **Bora Burst**: Cold wind swirl bursts violently causing *(character_level+1)* cold damage to *(character_level+1)* susceptible monsters.
+  * The cold brings great discomfort to all susceptible monsters in the room, decreasing monster save rolls by *-1* for the rest of the encounter; this penalty applies to the saves for this spell mentioned below.
+  * On critical, afflicted monsters must roll a monster save or remain motionless for *(character_level+1-dungeon_level)* rounds.
+  * Half damage on monster save.
+  * Only Mages can read scroll with this spell.
 
 <div class="page"/>
 
@@ -645,12 +654,12 @@ A *Paladin* equipped with a single or two handed weapon can channel divine favor
 
 These boons are:
 
-- *Blessing*: Provides a *+1* to a fellow party member's saving throw. This boon can be applied during someone else's turn, but it MUST be applied before rolling dice, otherwise it's too late and it has no effect.
-- *Center Mind*: This boon can free a teammate from the effects of compulsion leaving no secondary/after effects, effectively neutralizing that compulsion attack.
-- *Purify*: A *Paladin* rolls one *d6*, on a roll of *(4+dungeon_level-character_level)* a character is cleared of poison or disease (just one). *poisoned_level* has no effect on these calculations.
-- *Sacred Healing*: A *Paladin* can pray for recovery, restoring +*(character_level)* HP to a party member. However if this party member consumes a healing potion instead it recovers *(character_level/2+1)d6* HP as the contents of the bottle are now blessed. To do this, the boon must be applied during that character's turn and the character must choose to drink a potion as its action.
-- *Armor Of Faith*: One of your party members is afforded sacred protection for *character_level* rounds of +*(1+character_level/2)* AC and +*(1+character_level/2)* to saves. This can only be used during battle, and only on the *Paladin*'s turn, causing the *Paladins* to lose that round, and spend the next one in prayer.
-- *Cleansing Light*: The *Paladin* unleashes a purifying wave of light that inflicts *(character_level)d6* Damage to any evil or hostile undead nearby (no save). However, this attack comes at a steep cost as the *Paladin* endures a tremendous sacrifice to purify its surroundings causing *(1+character_level/2)* damage.
+* *Blessing*: Provides a *+1* to a fellow party member's saving throw. This boon can be applied during someone else's turn, but it MUST be applied before rolling dice, otherwise it's too late and it has no effect.
+* *Center Mind*: This boon can free a teammate from the effects of compulsion leaving no secondary/after effects, effectively neutralizing that compulsion attack.
+* *Purify*: A *Paladin* rolls one *d6*, on a roll of *(4+dungeon_level-character_level)* a character is cleared of poison or disease (just one). *poisoned_level* has no effect on these calculations.
+* *Sacred Healing*: A *Paladin* can pray for recovery, restoring +*(character_level)* HP to a party member. However if this party member consumes a healing potion instead it recovers *(character_level/2+1)d6* HP as the contents of the bottle are now blessed. To do this, the boon must be applied during that character's turn and the character must choose to drink a potion as its action.
+* *Armor Of Faith*: One of your party members is afforded sacred protection for *character_level* rounds of +*(1+character_level/2)* AC and +*(1+character_level/2)* to saves. This can only be used during battle, and only on the *Paladin*'s turn, causing the *Paladins* to lose that round, and spend the next one in prayer.
+* *Cleansing Light*: The *Paladin* unleashes a purifying wave of light that inflicts *(character_level)d6* Damage to any evil or hostile undead nearby (no save). However, this attack comes at a steep cost as the *Paladin* endures a tremendous sacrifice to purify its surroundings causing *(1+character_level/2)* damage.
 
 If a *Paladin* activates one of these boons during battle then it must spend its next turn in prayer - the *Paladin* will not be able to perform any action. The benefits remain even if the *Paladin* is slain.
 
@@ -686,13 +695,13 @@ If their boons make their total AC negative, they will incur AC damage each roun
 
 *Paladins* are very strict when it comes to social interactions. They are unwilling to have any kind of diplomatic relations with certain classes of monsters:
 
-- *Undead*: *Paladins* are irritated by their aura and will attack undead on the spot. Any friendly undead will steer clear of your party.
-- *Fiends*: A *Paladin* will never talk to or capture a fiend, but attempt to slay them instead. Even when a fiend is helpless, to a Paladin they are abominations and their existence is a menace in itself.
+* *Undead*: *Paladins* are irritated by their aura and will attack undead on the spot. Any friendly undead will steer clear of your party.
+* *Fiends*: A *Paladin* will never talk to or capture a fiend, but attempt to slay them instead. Even when a fiend is helpless, to a Paladin they are abominations and their existence is a menace in itself.
 
 Additionally, *Paladins* shun bribery choosing to intimidate instead. This uncharitable righteousness makes it hard for them to relate with certain monsters:
 
-- *Orcs*: Orcs will only be willing to ignore a party on a roll of *6* regardless of who does the talking. However Orcs being fearless means that as long as a *Paladin* does the talking, they will neither provide clues nor assistance.
-- *Goblins*: Goblins are easily frightened and will only be friendly on a roll of *6* regardless of who does the talking. However they are cowardly enough to be subdued into revealing clues.
+* *Orcs*: Orcs will only be willing to ignore a party on a roll of *6* regardless of who does the talking. However Orcs being fearless means that as long as a *Paladin* does the talking, they will neither provide clues nor assistance.
+* *Goblins*: Goblins are easily frightened and will only be friendly on a roll of *6* regardless of who does the talking. However they are cowardly enough to be subdued into revealing clues.
 
 <div class="page"/>
 
@@ -737,21 +746,25 @@ When wielding two single handed weapons, Rangers have two-handed weapon accuracy
 
 Rangers can use healing potions more effectively, healing an additional *+(character_level/2)* HP.
 
+<div class="page"/>
+
 #### Ranger Boon - Basic field medic training
 
-Rangers can add half their level for the purposes of antidote rolls. Regardless, a Ranger always successfully cure poison on a roll of *6*.
+Rangers can use cure potions on others during combat, but must perform a successful *Dex Save* to do this.
 
-#### Ranger Boon - AntiVenom Treatment
+#### Ranger Boon - Antivenom Treatment
 
 Rangers can add half their level for the purposes of antidote rolls. Regardless of the discrepancy, a ranger is always able to cure poison on a roll of *6*.
 
 #### Ranger Boon - Animal Empathy
 
-Rangers can avoid fighting animals that are friendly (but can't persuade them). Brownie rangers gain a *+1* to any persuadeable animal reactions.
+Rangers can avoid fighting animals that are friendly (but can't persuade them). Brownie rangers gain a *+1* to any persuadable animal reactions.
 
 #### Ranger Boon - Ranger Reconnaissance
 
 Rangers always peer into the room they're entering, looking for signs of trouble. Hence when a Ranger is the first in the room, Monsters have a tougher time catching them unprepared for combat.
+
+<div class="page"/>
 
 ### Rogue
 
@@ -761,6 +774,8 @@ Rangers always peer into the room they're entering, looking for signs of trouble
 </figure>
 
 Rogues are equally dexterous and deadly. They bring an equally valuable set of skills to weapon combat and to exploration.
+
+<div class="page"/>
 
 #### Rogue Gear
 
@@ -777,6 +792,8 @@ Rogues deliver devastating sneak attacks to susceptible enemies (enemies such as
 #### Rogue Boon - Deadly Sniper
 
 When equipped with a ranged weapon, Rogues get a *+1* to their dex save when rolling for sneak attacking.
+
+<div class="page"/>
 
 #### Rogue Boon - Magical Item Use
 
