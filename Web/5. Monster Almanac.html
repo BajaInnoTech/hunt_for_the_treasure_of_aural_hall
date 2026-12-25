@@ -463,6 +463,7 @@ em, figcaption {
 <li><a href="#level-0-encounters-table">Level 0 Encounters Table</a></li>
 <li><a href="#level-1-encounters-table">Level 1 Encounters Table</a></li>
 <li><a href="#level-2-encounters-table">Level 2 Encounters Table</a></li>
+<li><a href="#level-3-encounters-table">Level 3 Encounters Table</a></li>
 </ul>
 </li>
 </ul>
@@ -472,12 +473,15 @@ em, figcaption {
 <li><a href="#centerbatcenter">Bat</a></li>
 <li><a href="#centerblack-oozecenter">Black Ooze</a></li>
 <li><a href="#centergoblincenter">Goblin</a></li>
+<li><a href="#centerlichcenter">Lich</a></li>
 <li><a href="#centermimiccenter">Mimic</a></li>
+<li><a href="#centerminotaurcenter">Minotaur</a></li>
 <li><a href="#centerorccenter">Orc</a></li>
 <li><a href="#centerrecently-converted-vampirecenter">Recently Converted Vampire</a></li>
 <li><a href="#centerskeletoncenter">Skeleton</a></li>
 <li><a href="#centerspidercenter">Spider</a></li>
 <li><a href="#centersnakecenter">Snake</a></li>
+<li><a href="#centerwere-bearcenter">Were-bear</a></li>
 <li><a href="#centerzombiecenter">Zombie</a></li>
 </ul>
 </li>
@@ -521,6 +525,15 @@ em, figcaption {
 <li><a href="#centerskeletoncenter">Skeleton</a></li>
 <li><a href="#centerspidercenter">Spider</a>+</li>
 </ol>
+<h4 id="level-3-encounters-table">Level 3 Encounters Table</h4>
+<ol>
+<li><a href="#centerlichcenter">Lich</a>-</li>
+<li><a href="#centerzombiecenter">Zombie</a></li>
+<li><a href="#centerwere-bearcenter">Were-bear</a></li>
+<li><a href="#centerminotaurcenter">Minotaur</a></li>
+<li><a href="#centerblack-oozecenter">Black Ooze</a></li>
+<li><a href="#centerorccenter">Orc</a>*</li>
+</ol>
 <p><em>We are currently play-testing the rest of the journey, so unfortunately for now this is as deep as you should descend. However, should you descend further (into a level that's not currently covered), use monsters from the last charted level (for now).</em></p>
 <h2 id="monsters">Monsters</h2>
 <p>As mentioned before, there are many denizens in the depths however record keeping is not an easy task when you're in the heat of battle. Even afterwards, horror, fatigue or death seem to get in the way of proper recollection of the minutia of these dangerous beings. That said, here is a list of a few well known dwellers of the depths.</p>
@@ -538,25 +551,48 @@ em, figcaption {
   <center><img src="../Images/ooze.png" height="300" alt="Two black oozes assault you, though two more seem to be near maturation."></center>
   <i><center><figcaption>Black Oozes pose an unsurmountable challenge for ill-prepared explorers.</figcaption></center></i>
 </figure>
-<p>Black Oozes come in pairs and have <em>(dungeon_level+1)d6</em> HP and inflict the same amount of damage. They are immune to sneak attacks, sedation and all spells, and must be attacked by ranged weapons or they will split into <em>2</em> Black Oozes. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
+<p>Black Oozes come in pairs and have <em>(dungeon_level+1)d6</em> HP and inflict the same amount of damage. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
+<p><strong>Resilient Muck:</strong> Black Oozes are immune to sneak attacks, sedation and all spells, and must be attacked by ranged weapons or they will split into <em>2</em> Black Oozes. Even a high level party that runs out of ammunition can meet its end with this foe.</p>
+<p><strong>Immune To Smoke:</strong> Black Oozes have no senses affected by smoke.</p>
+<p><strong>Animosity:</strong> Black Ooozes are unable to reason, they are only guided by a voracious appetite. Ignore &quot;Enemy Reactions&quot;, they will always attack on sight.</p>
 <h3 id="centergoblincenter"><center>Goblin</center></h3>
 <figure>
   <center><img src="../Images/goblin.png" height="300" alt="A group of goblins, every action they take seems to be bathed in cruel intentions."></center>
   <i><center><figcaption>You encounter a party of goblins, their malice is something you can never get used to.</figcaption></center></i>
 </figure>
 <p>Goblins have <em>1d6</em> HP, but they attack in packs of <em>(dungeon_level+party_size)</em>. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
-<p><strong>Lightly Armored:</strong> Goblins have <em>(dungeon_level+1)/2</em> AC, meaning they have some armor from level 1 onwards.</p>
+<p><strong>Lightly Armored:</strong> Goblins have <em>(dungeon_level+1)/2</em> AC, meaning they have some armor from level 1 onward.</p>
 <p><strong>Strength In Numbers:</strong> Goblins inflict <em>1d6</em> damage when on their own. However when within the proximity of an another Goblin (there's more than one Goblin left) they instead inflict <em>(dungeon_level+number_of_goblins+1)+1d6</em> HP damage.</p>
-<p><strong>Underhanded Tactics:</strong> When there's than more than one Goblin adversary, upon landing a critical hit, another Goblin in its party is incentivized to take advantage of the distraction and attack the character with the least HP. This attack can potentially trigger an indefinite number of additional <em>Underhanded Tactics</em> attacks on consecutive critical attacks.</p>
+<p><strong>Underhanded Tactics:</strong> When there's more than one Goblin adversary, upon landing a critical hit, another Goblin in its party is incentivized to take advantage of the distraction and attack the character with the least HP. This attack can potentially trigger an indefinite number of additional <em>Underhanded Tactics</em> attacks on consecutive critical attacks.</p>
 <p><strong>Rejection Of Fairness:</strong> When the number of goblins left is lower than your party size, a Goblin will escape on a missed attack.</p>
 <p>Roll a reaction dice when encountering goblins, when uncertain pay <em>(dungeon_level+1)*100</em>g to bribe them.</p>
+<h3 id="centerlichcenter"><center>Lich</center></h3>
+<figure>
+  <center><img src="../Images/lich.png" height="300" alt="A lich's icy stare is directed toward your party."></center>
+  <i><center><figcaption>Liches have an equally brilliant and ruthless unresting stare.</figcaption></center></i>
+</figure>
+<p>A <em>Lich</em> is a formidable undead caster that is equally dangerous as it's hard to destroy. <em>Liches</em> have <em>(dungeon_level+party_size/2)*d6</em> HP, are immune to ranged weapons, sedation and sneak attacks.</p>
+<p><strong>Draining Aura</strong>: Just being around their vicinity of a <em>Lich</em> causes <em>(dungeon_level)</em> HP damage per round to members of your party.</p>
+<p><strong>Restoration</strong>: After defeating a <em>Lich</em> it will attempt to immediately recover. Roll a <em>d6</em>, on a <em>6</em> it will restore itself and continue fighting with full HP; On a <em>1</em>, re-roll the dice. On any other roll, the <em>Lich</em> is temporarily neutralized... Mark the room where you encountered the <em>Lich</em>, as it will be waiting for you should you return to that location.</p>
+<p><strong>Combat Spell Master</strong>: On attack, a <em>Lich</em> will cast a random spell (roll a <em>d6</em> - time does not stack on spells this applies to):<br>
+1. <em>Necrotic Spear</em>: you receive <em>(dungeon_level+1)*d6</em> HP damage<br>
+2. <em>Hold</em>: Two targets are incapacitated. Targets are held until they perform a successful magic save.<br>
+3. <em>Silence</em>: The Lich has made the entire party unable to cast spells for <em>(dungeon_level)</em> rounds.<br>
+4. <em>Sleep</em>: One target is asleep for <em>3</em> rounds, no save. Even Elves are susceptible to this.<br>
+5. <em>Cold Winds</em>: All players in the room receive <em>(dungeon_level+1)*2</em> damage.<br>
+6. <em>Raise Undead</em>: The Lich summons a skeleton to its aid. It has <em>(dungeon_level)</em> HP and damage.</p>
+<p><strong>Armored:</strong> Liches have <em>(dungeon_level+1)</em> AC, though most of this armament is magical.</p>
+<p><strong>Undead:</strong> Liches are undead creatures.</p>
+<p><strong>Immune To Cold:</strong> Liches are unaffected by cold.</p>
+<p><strong>Immune To Smoke:</strong> Liches are unaffected by smoke.</p>
+<p><strong>Evil:</strong> Liches you'll find wandering in the dungeon are inherently evil entities.</p>
 <h3 id="centermimiccenter"><center>Mimic</center></h3>
 <figure>
   <center><img src="../Images/mimic.png" height="300" alt="A mimic disguised as a chest ready to pounce on an unsuspecting explorer."></center>
   <i><center><figcaption>Mimics are the dungeons prime opportunists, laying in wait for their next meal.</figcaption></center></i>
 </figure>
-<p>Mimics hide waiting to catch unwary prey and posing as a treasure makes for a compelling lure. When confronted by a mimic the character that discovered it must roll a dex save, if failed the mimic latches onto the player and performs a barrage of successful attacks inflicting <em>(maximum damage)</em> each turn. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
-<p>When a mimic has already latched, the player must now roll a body save (raw strength) to escape. Mimics can only latch on to one player at a time, should the discoverer escape, then their main target is whomever is weakest. They have <em>2*(dungeon_level+party_size/3)d6</em> HP.</p>
+<p>Mimics hide waiting to catch unwary prey and posing as a treasure makes for a compelling lure. When confronted by a mimic the character that discovered it must roll a <em>dex_save</em>, if failed the mimic latches onto the player and performs a barrage of successful attacks inflicting <em>(maximum damage)</em> each turn attacking first the round it was discovered. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
+<p>When a mimic has already latched, the player must now roll a body save (raw strength) to escape, and are unable to do anything other than attempt to free themselves. Mimics can only latch on to one player at a time, should the discoverer escape, then their main target is whomever is weakest. They have <em>2*(dungeon_level+party_size/3)d6</em> HP, and inflict <em>(dungeon_level+1)d6/2</em> damage.</p>
 <p><strong>Opportune Getaway</strong>: Should they kill an adventurer, they will escape with the body making it impossible to revive the fallen character.</p>
 <p><strong>Self Preservation</strong>: When a mimic's life is reduced to <em>(dungeon_level+1)</em> HP it will immediately escape.</p>
 <h3 id="centerminotaurcenter"><center>Minotaur</center></h3>
@@ -597,6 +633,7 @@ em, figcaption {
 </figure>
 <p>Skeletons are undead monsters that come in <em>(party_size)</em> quantities, and have <em>(dungeon_level+1)d6</em> HP and inflict the same damage. Skeletons are immune to ranged weapons (though they sound musical when struck), sedation and sneak attacks. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
 <p><strong>Reanimate:</strong> When a skeleton is defeated, it must be attacked again the next round or it will recover half its HP total. If not completely destroyed, they can reanimate an indefinite amount of times.</p>
+<p><strong>Immune To Smoke:</strong> Skeletons are unaffected by smoke.</p>
 <p><strong>Undead:</strong> Skeletons are undead creatures.</p>
 <h3 id="centerspidercenter"><center>Spider</center></h3>
 <figure>
@@ -613,9 +650,19 @@ em, figcaption {
 <p>You are attacked by a large snake. It has <em>(party_size+dungeon_level+1)d6</em> HP, and inflicts <em>(dungeon_level+1)d6</em> damage. These slithering reptiles are not venomous, yet they are still quite lethal.</p>
 <p>When a snake performs a <a href="#critical-attack">critical attack</a>, the target must make a successful magic save or it will become <em>hypnotized</em> for <em>(dungeon_level+1)</em> rounds. If the attack is not critical but is any combination of <em>(dungeon_level+1)/2</em> <em>5s</em> and <em>6s</em> it will perform a <em>whiplash attack</em> instead.</p>
 <p>Snakes have an accuracy equivalent to a character using single-handed weapon (remember to add <em>+1</em> to the monster level).</p>
+<p><strong>Lightly Armored:</strong> Snakes have a tough skin that grants them <em>(dungeon_level+1)/2</em> AC.</p>
 <p><strong>Hypnotized:</strong> When a target is hypnotized by a snake, the target will become motionless (unable to attack, defend or assist in any way). A successful Magic save ends this condition early. If the target successfully saves vs hypnotism the angered snake still delivers critical attack damage. Otherwise, the target is unharmed that round.</p>
 <p><strong>Whiplash Attack:</strong> The snake coils itself then unleashes a punishing blow, the target must perform a successful body save or will be sprained.</p>
+<p><strong>Vulnerable To Smoke:</strong> Snake's sense of smell is devastated by smoke, affecting their aim and focus. All their attack die decreases by <em>-1</em> for the rest of the encounter, making it unlikely to Hypnotize your party.</p>
 <p>Brownies can talk to snakes, when persuadable pay <em>(dungeon_level+1)*2</em> rations.</p>
+<h3 id="centerwere-bearcenter"><center>Were-bear</center></h3>
+<figure>
+  <center><img src="../Images/were-bear.png" height="300" alt="An armored wear bear bears its fangs."></center>
+  <i><center><figcaption>A were-bear stands in front of you, its roar is quite intimidating.</figcaption></center></i>
+</figure>
+<p>An unbearably strong and ferocious adversary with <em>(dungeon_level+party_size+level+1)d6</em> HP.</p>
+<p><strong>Escalating Ferocity:</strong> <em>Were-Bears</em> grow more vicious as the battle drags on. Their initial damage is <em>((dungeon_level+1)/2)d6</em> HP damage. However, each round they add cumulative <em>(1+dungeon_level)</em> to damage on each attack on top of what they rolled. Hence, the sooner they're dispatched the better.</p>
+<p><strong>Armored:</strong> <em>Were-Bears</em> have extremely tough hide granting them <em>(dungeon_level+1)</em> AC.</p>
 <h3 id="centerzombiecenter"><center>Zombie</center></h3>
 <figure>
   <center><img src="../Images/zombie.png" height="300" alt="Lifeless corpses stumble in your direction."></center>
@@ -623,8 +670,11 @@ em, figcaption {
 </figure>
 <p>Zombies should never be underestimated, their threat is in their numbers and their ability to add to them. You are attacked by <em>(party_size+dungeon_level+1)</em> <em>Zombies</em>. Each zombie has <em>1d6</em> HP, but can't be sneak attacked, sedated or compelled by most means since they are mindless.</p>
 <p><strong>Voracious Grip:</strong> On an attack of <em>4</em> or more, the player must perform a dex save or be grappled. Once grappled the player receives maximum damage until a successful dex save or another character kills that <em>Zombie</em>.</p>
-<p><strong>Assimilating Taint:</strong> Characters slain by <em>Zombies</em> immediately rise as <em>Zombies</em> themselves attacking other players in that round. One can restore a Zombified character with a raise the dead spell without a need for rolling any save.</p>
+<p><strong>Assimilating Taint:</strong> Characters slain by <em>Zombies</em> immediately rise as <em>Zombies</em> themselves attacking other players in that round. One can restore a Zombified character with a raise the dead spell without a need for rolling a save.</p>
 <p><strong>Incompatible With Life:</strong> <em>Zombies</em> are immediately neutralized by means of a raise the dead spell, and harmed by curative spells or items.</p>
+<p><strong>Immune To Smoke:</strong> Zombies are unaffected by smoke.</p>
+<p><strong>Vulnerable To Fire:</strong> Zombies take an additional <em>(d6+character_level)</em> damage from fire attacks.</p>
+<p><strong>Animosity:</strong> Zombies are unable to reason, they are only guided by a voracious appetite. Ignore &quot;Enemy Reactions&quot;, they will always attack on sight.</p>
 <p><strong>Undead</strong>: <em>Zombies</em> are undead creatures.</p>
 </body>
 </html>
