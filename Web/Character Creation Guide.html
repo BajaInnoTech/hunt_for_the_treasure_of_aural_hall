@@ -489,10 +489,6 @@ em, figcaption {
 <li><a href="#dwarf-special-feature---see-in-the-dark">Dwarf Special Feature - See In The Dark</a></li>
 </ul>
 </li>
-</ul>
-</li>
-</ul>
-<ul>
 <li><a href="#elf">Elf</a>
 <ul>
 <li><a href="#elf-saves">Elf Saves</a></li>
@@ -520,7 +516,7 @@ em, figcaption {
 </ul>
 </li>
 </ul>
-<ul>
+</li>
 <li><a href="#classes">Classes</a>
 <ul>
 <li><a href="#fighter">Fighter</a>
@@ -555,10 +551,6 @@ em, figcaption {
 <li><a href="#mage-spell-list">Mage Spell List</a></li>
 </ul>
 </li>
-</ul>
-</li>
-</ul>
-<ul>
 <li><a href="#paladin">Paladin</a>
 <ul>
 <li><a href="#paladin-gear">Paladin Gear</a></li>
@@ -590,8 +582,6 @@ em, figcaption {
 <li><a href="#ranger-boon---ranger-reconnaissance">Ranger Boon - Ranger Reconnaissance</a></li>
 </ul>
 </li>
-</ul>
-<ul>
 <li><a href="#rogue">Rogue</a>
 <ul>
 <li><a href="#rogue-gear">Rogue Gear</a></li>
@@ -601,6 +591,8 @@ em, figcaption {
 <li><a href="#rogue-boon---magical-item-use">Rogue Boon - Magical Item Use</a></li>
 <li><a href="#rogue-boon---rogue-reconnaissance">Rogue Boon - Rogue Reconnaissance</a></li>
 <li><a href="#rogue-boon---finishing-blow">Rogue Boon - Finishing Blow</a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -846,7 +838,7 @@ em, figcaption {
 <li>Only Mages can read a scroll with this spell.</li>
 </ul>
 </li>
-<li><strong>Bora Burst</strong>: Cold wind swirl bursts violently causing <em>(character_level+1)</em> cold damage to <em>(character_level+1)</em> susceptible monsters.
+<li><strong>Bora Burst</strong>: Cold wind swirl bursts violently causing <em>(character_level)*d6</em> cold damage to <em>(character_level+1)</em> susceptible monsters.
 <ul>
 <li>The cold brings great discomfort to all susceptible monsters in the room, decreasing monster save rolls by <em>-1</em> for the rest of the encounter; this penalty applies to the saves for this spell mentioned below.</li>
 <li>On critical, afflicted monsters must roll a monster save or remain motionless for <em>(character_level+1-dungeon_level)</em> rounds.</li>
@@ -954,7 +946,7 @@ em, figcaption {
 <h4 id="rogue-gear">Rogue Gear</h4>
 <p>Rogues are able to use anything they find except for plate armor.</p>
 <h4 id="rogue-boon---expert-explorer">Rogue Boon - Expert Explorer</h4>
-<p>Rogues get a <em>+1</em> to search and lock picking rolls. Additionally they get a <em>+2</em> to trap rolls.</p>
+<p>Rogues get a <em>+1</em> to search and lock picking rolls. Additionally they get a <em>+2</em> to trap disablement rolls, and a +1 to saves vs traps.</p>
 <h4 id="rogue-boon---sneak-attack">Rogue Boon - Sneak Attack</h4>
 <p>Rogues deliver devastating sneak attacks to susceptible enemies (enemies such as undead may be immune, receiving a normal attack instead). To inflict them they must first hide, by spending a turn inactive and succeeding a dex save, then they produce a <em>(6*character_level)d6</em> damage. Basically they gain full damage die plus an additional <em>1d6</em> roll of damage.</p>
 <h4 id="rogue-boon---deadly-sniper">Rogue Boon - Deadly Sniper</h4>
@@ -967,6 +959,5 @@ em, figcaption {
 <h4 id="rogue-boon---finishing-blow">Rogue Boon - Finishing Blow</h4>
 <p>On a critical attack Rogues can deliver a deadly blow capable of finishing an opponent on a single strike. When landing a critical attack, roll against <em>(monster_hp_dice - character_level)</em>, if the attack succeeds, you have defeated your opponent. If it fails, it will still inflict normal damage.</p>
 <p>This attack does not affect bosses.</p>
-
 </body>
 </html>

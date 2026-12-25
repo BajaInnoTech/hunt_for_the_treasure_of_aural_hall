@@ -119,9 +119,6 @@ All characters combine their species with their profession, something the great 
     * [Dwarf Special Feature - Poison Immunity](#dwarf-special-feature---poison-immunity)
     * [Dwarf Special Feature - Dwarven Resilience](#dwarf-special-feature---dwarven-resilience)
     * [Dwarf Special Feature - See In The Dark](#dwarf-special-feature---see-in-the-dark)
-
-<div class="page"/>
-
   * [Elf](#elf)
     * [Elf Saves](#elf-saves)
     * [Elf Classes](#elf-classes)
@@ -139,9 +136,6 @@ All characters combine their species with their profession, something the great 
     * [Human Special Feature - Human Perseverance](#human-special-feature---human-perseverance)
     * [Human Special Feature - Human Intuition](#human-special-feature---human-intuition)
     * [Human Special Feature - Inspiring Determination](#human-special-feature---inspiring-determination)
-
-<div class="page"/>
-
 * [Classes](#classes)
   * [Fighter](#fighter)
     * [Fighter Gear](#fighter-gear)
@@ -166,9 +160,6 @@ All characters combine their species with their profession, something the great 
     * [Mage Boon - Magic Scholar](#mage-boon---magic-scholar)
     * [Mage Boon - Magical Attunement](#mage-boon---magical-attunement)
     * [Mage Spell List](#mage-spell-list)
-
-<div class="page"/>
-
   * [Paladin](#paladin)
     * [Paladin Gear](#paladin-gear)
     * [Paladin Boon - Resistant to Evil](#paladin-boon---resistant-to-evil)
@@ -194,9 +185,6 @@ All characters combine their species with their profession, something the great 
     * [Ranger Boon - AntiVenom Treatment](#ranger-boon---antivenom-treatment)
     * [Ranger Boon - Animal Empathy](#ranger-boon---animal-empathy)
     * [Ranger Boon - Ranger Reconnaissance](#ranger-boon---ranger-reconnaissance)
-
-<div class="page"/>
-
   * [Rogue](#rogue)
     * [Rogue Gear](#rogue-gear)
     * [Rogue Boon - Expert Explorer](#rogue-boon---expert-explorer)
@@ -598,7 +586,7 @@ Due to their mastery of magic, Mages can re-roll *magic save* die that land on o
   * Only Mages can read a scroll with this spell.
 * **Stop**: Target remains immobilized for *(character_level-dungeon_level+1)* turns.
   * Only Mages can read a scroll with this spell.
-* **Bora Burst**: Cold wind swirl bursts violently causing *(character_level+1)* cold damage to *(character_level+1)* susceptible monsters.
+* **Bora Burst**: Cold wind swirl bursts violently causing *(character_level)\*d6* cold damage to *(character_level+1)* susceptible monsters.
   * The cold brings great discomfort to all susceptible monsters in the room, decreasing monster save rolls by *-1* for the rest of the encounter; this penalty applies to the saves for this spell mentioned below.
   * On critical, afflicted monsters must roll a monster save or remain motionless for *(character_level+1-dungeon_level)* rounds.
   * Half damage on monster save.
@@ -722,6 +710,8 @@ Rangers are versatile explorers who combine combat effectiveness, basic healing 
 
 Rangers are able to use anything they find except for plate armor.
 
+<div class="page"/>
+
 #### Ranger Boon - Adept Explorer
 
 Rangers gain a *+1* to rolls when searching and disabling traps.
@@ -783,7 +773,7 @@ Rogues are able to use anything they find except for plate armor.
 
 #### Rogue Boon - Expert Explorer
 
-Rogues get a *+1* to search and lock picking rolls. Additionally they get a *+2* to trap rolls.
+Rogues get a *+1* to search and lock picking rolls. Additionally they get a *+2* to trap disablement rolls, and a +1 to saves vs traps.
 
 #### Rogue Boon - Sneak Attack
 
