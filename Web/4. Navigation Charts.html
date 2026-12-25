@@ -508,6 +508,8 @@ em, figcaption {
 <li><a href="#finding-secret-doors">Finding Secret Doors</a></li>
 <li><a href="#searching--secret-door-detection">Searching &amp; Secret Door Detection</a></li>
 <li><a href="#picking-locks">Picking Locks</a></li>
+</ul>
+<ul>
 <li><a href="#treasure">Treasure</a>
 <ul>
 <li><a href="#treasure-table">Treasure Table</a></li>
@@ -546,7 +548,7 @@ em, figcaption {
 <h2 id="room-layout">Room layout</h2>
 <figure>
   <center><img src="../Images/navigation.png" height="300" alt="You see three very distinct doors before you. One ornate, one made of iron, the other a basic yet sturdy reinforced wooden door."></center>
-  <i><center><figcaption>Rooms vary in size, shape, and form. One room may be a cave, another a hall in an underground city. But a room can be considered of sufficient size for most tactical enterprises from area effects to skirmishes to navigation within a short span of time. And their layout, representative of tactical possibilities.</figcaption></center></i>
+  <i><center><figcaption>Room sizes vary, but they can be considered of sufficient size for most tactical enterprises from area effects to skirmishes to navigation within a short span of time.</figcaption></center></i>
 </figure>
 <p>For simplicity, rooms are described from the perspective of the entrance. An exit towards the front is considered &quot;Door 1&quot; or more concisely D1 (regardless of whether there is a door or just an open cave). To the left, is D2 and to the right is D3. Some exits can be seen in plain sight but some are hidden, these are depicted as Secret or S (S1, S2 or S3).</p>
 <p>Roll a <em>d6</em> to discover the room layout:</p>
@@ -605,6 +607,7 @@ D2     *
 ***EN***
 </div></code></pre>
 <p>Open doors can be traversed normally upon discovery; secret doors must be found before using, see <em>searching &amp; secret door detection</em> below.</p>
+<p><strong>DO NOT roll for contents on the entrance, the entrance is always an empty room.</strong></p>
 <h3 id="room-contents">Room Contents</h3>
 <p>Once you determined the layout of the room, roll a d6 in the room contents table to determine what is actually in the room:</p>
 <h4 id="room-contents-table">Room Contents Table</h4>
@@ -643,37 +646,39 @@ D2     *
 </tbody>
 </table>
 <ul>
-<li>Keep in mind that at least on the first levels, you may run into a flight of stairs a bit earlier, <a href="#staircase-travels-per-level">see staircases per level</a>.</li>
+<li>Keep in mind that at least on the first levels, you may run into a flight of stairs a bit earlier, <a href="#deceptfully-tame-surface">see Deceptfully Tame Surface</a>.</li>
 </ul>
-<h4 id="staircase-travels-per-level">Staircase travels per level</h4>
-<p>Staircases are easier to find near the surface but it gets harder as you descend. On the first floors, adventurers are guaranteed to find a staircase after exploring for a while, as you can see in the table below:</p>
+<h4 id="deceptfully-tame-surface">Deceptfully Tame Surface</h4>
+<p>The Dungeon is deceptfuly approachable near the surface: the rooms are small, traps less lethal and journeys are always short. However, as your travels take you deeper into its bowels you'll find yourself pitted against greater and greater peril in prolonged excursions.</p>
+<p>In the first few floors, every adventuring party is bound to find themselves experiencing a quest event or reaching a staircase after exploring a certain amount of rooms. However, both of these counts go to 0 if a stair case or quest event is rolled and has an effect (that is, you had not yet discovered the stairs or the quest event is still relevant).</p>
 <table>
 <thead>
 <tr>
-<th><strong>Staring Dungeon Level</strong></th>
-<th><strong>Destination Dungeon Level</strong></th>
-<th><strong>Maximum number of rooms</strong></th>
+<th><strong>Current Dungeon Level</strong></th>
+<th><strong>Triggering A Quest Event</strong></th>
+<th><strong>Reaching A Staircase</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0th</td>
-<td>1st</td>
-<td>6 + 1d6</td>
+<td>6 rooms</td>
+<td>8 rooms</td>
 </tr>
 <tr>
 <td>1st</td>
-<td>2nd</td>
-<td>6 + 2d6</td>
+<td>8 rooms</td>
+<td>10 rooms</td>
 </tr>
 <tr>
 <td>2nd</td>
-<td>3rd</td>
-<td>8 + 2d6</td>
+<td>10 rooms</td>
+<td>14 rooms</td>
 </tr>
 </tbody>
 </table>
-<p>Descent from level <em>3</em> onward can only be requires an exact staircase roll to reveal the way down.</p>
+<p>If you have already found a staircase, then triggering a staircase will lead you into a empty room.</p>
+<p>Descent from level <em>3</em> onward requires an exact roll to reveal the way down or triggering a quest event.</p>
 <h2 id="hazard-dice-and-non-combat-events">Hazard Dice And Non Combat Events</h2>
 <p>Hazard dice depict the dangerous nature of the dungeon, thrown after 4 non-combat events.</p>
 <h3 id="non-combat-event">Non Combat Event</h3>
@@ -1264,7 +1269,8 @@ D2     *
   <i><center><figcaption>This party has run into a massive hub of staircases. Most flights of stairs lead straight up or down, but it's impossible to anticipate a staircase layout.</figcaption></center></i>
 </figure>
 <p>If you choose to traverse these stairs, roll a <em>d6</em>, and use Stairs Table to find out what you discovered in your travels:</p>
-<p><em>Note that traversing a flight of stairs counts as traversing a room for the purposes of hazard dice rolls. Though this comes into effect after reaching your destination. In short you have your first non-combat event on the new floor.</em></p>
+<p><em>Note that traversing a flight of stairs counts as a non-combat event for the purposes of hazard dice rolls. Though this comes into effect after reaching your destination. In short you have your first non-combat event on the new floor.</em></p>
+<p><em>The first room you exit will have an opening at the entrance (the &quot;EN&quot; at the bottom of the diagram) if the room has only one visible exit, and be a solid wall otherwise. In other words, if the room layout roll is a 1 or 2, mark &quot;EN&quot; as a wall.</em></p>
 <h4 id="stairs-table">Stairs Table</h4>
 <table>
 <thead>
@@ -1300,7 +1306,8 @@ D2     *
 </tr>
 </tbody>
 </table>
-<p><em>As soon as you enter a new room you should begin charting your map on a different page or a distant part of the page if you have space. Make sure to mark this initial room as the exit to the surface, see: <strong>making your way back</strong>.</em></p>
+<p><em>Note that traversing a flight of stairs counts as a non-combat event for the purposes of hazard dice rolls. Though this comes into effect after reaching your destination. In short you have your first non-combat event on the new floor.</em></p>
+<p><em>The first room you exit will have an opening at the entrance (the &quot;EN&quot; at the bottom of the diagram) if the room has only one visible exit, and be a solid wall otherwise. In other words, if the room layout roll is a 1 or 2, mark &quot;EN&quot; as a wall.</em></p>
 <h4 id="reached-a-normal-room">Reached A Normal Room</h4>
 <p>Roll the room Contents Table, keeping in mind you are now one level deeper. Don't forget to notate the staircase in this room.</p>
 <h4 id="reached-an-empty-room">Reached An Empty Room</h4>
