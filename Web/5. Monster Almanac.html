@@ -554,6 +554,7 @@ em, figcaption {
 <p>Black Oozes come in pairs and have <em>(dungeon_level+1)d6</em> HP and inflict the same amount of damage. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
 <p><strong>Resilient Muck:</strong> Black Oozes are immune to sneak attacks, sedation and all spells, and must be attacked by ranged weapons or they will split into <em>2</em> Black Oozes. Even a high level party that runs out of ammunition can meet its end with this foe.</p>
 <p><strong>Immune To Smoke:</strong> Black Oozes have no senses affected by smoke.</p>
+<p><strong>Animosity:</strong> Black Ooozes are unable to reason, they are only guided by a voracious appetite. Ignore &quot;Enemy Reactions&quot;, they will always attack on sight.</p>
 <h3 id="centergoblincenter"><center>Goblin</center></h3>
 <figure>
   <center><img src="../Images/goblin.png" height="300" alt="A group of goblins, every action they take seems to be bathed in cruel intentions."></center>
@@ -590,8 +591,8 @@ em, figcaption {
   <center><img src="../Images/mimic.png" height="300" alt="A mimic disguised as a chest ready to pounce on an unsuspecting explorer."></center>
   <i><center><figcaption>Mimics are the dungeons prime opportunists, laying in wait for their next meal.</figcaption></center></i>
 </figure>
-<p>Mimics hide waiting to catch unwary prey and posing as a treasure makes for a compelling lure. When confronted by a mimic the character that discovered it must roll a <em>dex_save</em>, if failed the mimic latches onto the player and performs a barrage of successful attacks inflicting <em>(maximum damage)</em> each turn. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
-<p>When a mimic has already latched, the player must now roll a body save (raw strength) to escape. Mimics can only latch on to one player at a time, should the discoverer escape, then their main target is whomever is weakest. They have <em>2*(dungeon_level+party_size/3)d6</em> HP.</p>
+<p>Mimics hide waiting to catch unwary prey and posing as a treasure makes for a compelling lure. When confronted by a mimic the character that discovered it must roll a <em>dex_save</em>, if failed the mimic latches onto the player and performs a barrage of successful attacks inflicting <em>(maximum damage)</em> each turn attacking first the round it was discovered. They have an accuracy equivalent to a character using single weapon (remember to add <em>+1</em> to the monster level).</p>
+<p>When a mimic has already latched, the player must now roll a body save (raw strength) to escape, and are unable to do anything other than attempt to free themselves. Mimics can only latch on to one player at a time, should the discoverer escape, then their main target is whomever is weakest. They have <em>2*(dungeon_level+party_size/3)d6</em> HP, and inflict <em>(dungeon_level+1)d6/2</em> damage.</p>
 <p><strong>Opportune Getaway</strong>: Should they kill an adventurer, they will escape with the body making it impossible to revive the fallen character.</p>
 <p><strong>Self Preservation</strong>: When a mimic's life is reduced to <em>(dungeon_level+1)</em> HP it will immediately escape.</p>
 <h3 id="centerminotaurcenter"><center>Minotaur</center></h3>
@@ -669,11 +670,11 @@ em, figcaption {
 </figure>
 <p>Zombies should never be underestimated, their threat is in their numbers and their ability to add to them. You are attacked by <em>(party_size+dungeon_level+1)</em> <em>Zombies</em>. Each zombie has <em>1d6</em> HP, but can't be sneak attacked, sedated or compelled by most means since they are mindless.</p>
 <p><strong>Voracious Grip:</strong> On an attack of <em>4</em> or more, the player must perform a dex save or be grappled. Once grappled the player receives maximum damage until a successful dex save or another character kills that <em>Zombie</em>.</p>
-<p><strong>Assimilating Taint:</strong> Characters slain by <em>Zombies</em> immediately rise as <em>Zombies</em> themselves attacking other players in that round. One can restore a Zombified character with a raise the dead spell without a need for rolling any save.</p>
+<p><strong>Assimilating Taint:</strong> Characters slain by <em>Zombies</em> immediately rise as <em>Zombies</em> themselves attacking other players in that round. One can restore a Zombified character with a raise the dead spell without a need for rolling a save.</p>
 <p><strong>Incompatible With Life:</strong> <em>Zombies</em> are immediately neutralized by means of a raise the dead spell, and harmed by curative spells or items.</p>
 <p><strong>Immune To Smoke:</strong> Zombies are unaffected by smoke.</p>
 <p><strong>Vulnerable To Fire:</strong> Zombies take an additional <em>(d6+character_level)</em> damage from fire attacks.</p>
+<p><strong>Animosity:</strong> Zombies are unable to reason, they are only guided by a voracious appetite. Ignore &quot;Enemy Reactions&quot;, they will always attack on sight.</p>
 <p><strong>Undead</strong>: <em>Zombies</em> are undead creatures.</p>
-
 </body>
 </html>
